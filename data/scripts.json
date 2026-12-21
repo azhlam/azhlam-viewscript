@@ -264,7 +264,16 @@
           "slug": "hop-server",
           "name": "HOP SERVER",
           "description": "hop cung ban than",
-          "scripts": []
+          "scripts": [
+            {
+              "id": "852aed54-e155-4010-a345-6f1eb5290513",
+              "name": "TEDDY HUB",
+              "game": "ROBLOX",
+              "description": "HOPSERVER",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/HopBoss.lua\"))()",
+              "updated_at": "2026-12-21T15:04:36.429Z"
+            }
+          ]
         }
       ]
     },
