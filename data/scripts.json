@@ -37,6 +37,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/TeddyHub.lua\"))()",
           "updated_at": "2026-12-21T12:37:39.043Z"
+        },
+        {
+          "id": "84668918-6091-4a4a-bc8b-6d1529f94c66",
+          "name": "KS HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://vxezestudio.online/api/scripts/script_NLtAxTb4rXVty/stream/init\"))()",
+          "updated_at": "2026-12-21T12:38:04.896Z"
         }
       ]
     },
