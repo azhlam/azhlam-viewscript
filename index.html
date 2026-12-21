@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZHLAM - SCRIPT</title>
+<style>
+:root{--bg:#07050d;--panel:#120c1f;--panel-2:#1b1232;--line:rgba(167,139,250,.18);--accent:#8b5cf6;--accent-2:#c084fc;--gold:#e9c46a;--text:#ece7f7;--muted:#9a8fb8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;color:var(--text);min-height:100vh;background:radial-gradient(900px 500px at 8% -8%,rgba(139,92,246,.28),transparent 60%),var(--bg)}
+header{position:sticky;top:0;z-index:10;background:rgba(7,5,13,.9);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:16px}
+.brand{font-weight:800;font-size:20px;letter-spacing:.14em;text-decoration:none;background:linear-gradient(90deg,var(--accent-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.crumbs{flex:1;font-size:14px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{color:var(--accent-2);text-decoration:none}
+.burger{position:relative;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;flex-shrink:0}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--text);border-radius:2px}
+.burger span:nth-child(1){top:13px}.burger span:nth-child(2){top:20px}.burger span:nth-child(3){top:27px}
+.menu{position:fixed;right:20px;top:66px;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:170px;z-index:20}
+.menu a{display:block;padding:10px 14px;color:var(--text);text-decoration:none;border-radius:8px;font-size:14px}
+.menu a:hover{background:rgba(139,92,246,.2)}
+main{max-width:1100px;margin:auto;padding:36px 20px 90px}
+h1{font-size:26px;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:20px;transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:14px;line-height:1.5}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.arrow{color:var(--accent-2);font-size:22px}
+.tag{display:inline-block;margin:12px 8px 0 0;font-size:12px;color:var(--gold);border:1px solid rgba(233,196,106,.35);padding:3px 10px;border-radius:999px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.code-head{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}
+.code-head span{color:var(--muted);font-size:13px}
+.btn{font:inherit;font-weight:600;color:#fff;cursor:pointer;border:0;border-radius:10px;padding:10px 18px;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+pre{background:#05030a;border:1px solid var(--line);border-radius:12px;padding:18px;overflow:auto;max-height:520px}
+code{font-family:Consolas,monospace;font-size:13.5px;line-height:1.6;color:#d8ccff;white-space:pre}
+.empty{color:var(--muted);text-align:center;padding:60px 0;border:1px dashed var(--line);border-radius:16px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="#">AZHLAM - SCRIPT</a>
+    <nav class="crumbs" id="crumbs"></nav>
+    <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden><a id="admin-link" href="#">Quản trị</a></div>
+
+<main id="app"><p class="sub">Đang tải...</p></main>
+<footer>© AZHLAM - SCRIPT</footer>
+
+<script>
+const ADMIN_URL = "https://azhlam-sharescript.github.io/azhlam-sharescript/";
+document.getElementById("admin-link").href = ADMIN_URL;
+
+const app = document.getElementById("app");
+const crumbs = document.getElementById("crumbs");
+const burger = document.getElementById("burger");
+const menu = document.getElementById("menu");
+let CATS = [];
+
+function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") node.className = v;
+    else if (k === "on") for (const [ev, fn] of Object.entries(v)) node.addEventListener(ev, fn);
+    else node.setAttribute(k, v);
+  }
+  node.append(...children.flat().filter(c => c !== null && c !== undefined && c !== false));
+  return node;
+}
+
+function setCrumbs(items) {
+  const parts = [];
+  items.forEach((item, i) => {
+    if (i > 0) parts.push("/");
+    parts.push(item.href ? el("a", { href: item.href }, item.label) : el("span", {}, item.label));
+  });
+  crumbs.replaceChildren(...parts);
+}
+
+function fmtDate(iso) {
+  return iso ? new Date(iso).toLocaleDateString("vi-VN") : "";
+}
+
+function renderHome() {
+  setCrumbs([{ label: "Trang chủ" }]);
+  app.replaceChildren(
+    el("h1", {}, "Chọn danh mục"),
+    el("p", { class: "sub" }, "Chọn một danh mục để xem các script đã được chia sẻ."),
+    CATS.length === 0
+      ? el("div", { class: "empty" }, "Chưa có danh mục nào.")
+      : el("section", { class: "grid" }, ...CATS.map(cat =>
+          el("button", { class: "card", on: { click: () => (location.hash = cat.slug) } },
+            el("h3", {}, cat.name),
+            el("p", {}, cat.description || ""),
+            el("span", { class: "tag" }, `${cat.scripts.length} script`))))
+  );
+}
+
+function renderCategory(cat) {
+  setCrumbs([{ label: "Trang chủ", href: "#" }, { label: cat.name }]);
+  app.replaceChildren(
+    el("h1", {}, cat.name),
+    el("p", { class: "sub" }, cat.description || ""),
+    cat.scripts.length === 0
+      ? el("div", { class: "empty" }, "Chưa có script trong mục này.")
+      : el("section", { class: "list" }, ...cat.scripts.map(s =>
+          el("button", { class: "card row", on: { click: () => (location.hash = `${cat.slug}/${s.id}`) } },
+            el("div", {},
+              el("h3", {}, s.name),
+              el("p", {}, s.description || ""),
+              s.game ? el("span", { class: "tag" }, s.game) : null,
+              el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`)),
+            el("span", { class: "arrow", "aria-hidden": "true" }, "›"))))
+  );
+}
+
+function renderScript(cat, s) {
+  setCrumbs([
+    { label: "Trang chủ", href: "#" },
+    { label: cat.name, href: `#${cat.slug}` },
+    { label: s.name }
+  ]);
+  const copyBtn = el("button", { class: "btn", type: "button" }, "Sao chép");
+  copyBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(s.code || "");
+      copyBtn.textContent = "Đã sao chép";
+    } catch (err) {
+      console.error(err);
+      copyBtn.textContent = "Không sao chép được";
+    }
+    setTimeout(() => (copyBtn.textContent = "Sao chép"), 1600);
+  });
+  app.replaceChildren(
+    el("div", { class: "panel" },
+      el("h1", {}, s.name),
+      el("p", { class: "sub" }, s.description || ""),
+      s.game ? el("span", { class: "tag" }, s.game) : null,
+      el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`),
+      el("div", { class: "code-head" }, el("span", {}, "Mã script"), copyBtn),
+      el("pre", {}, el("code", {}, s.code || "")))
+  );
+}
+
+function route() {
+  const [catSlug, scriptId] = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+  if (!catSlug) return renderHome();
+  const cat = CATS.find(c => c.slug === catSlug);
+  if (!cat) return renderHome();
+  const s = scriptId ? cat.scripts.find(x => x.id === scriptId) : null;
+  return s ? renderScript(cat, s) : renderCategory(cat);
+}
+
+burger.addEventListener("click", e => {
+  e.stopPropagation();
+  menu.hidden = !menu.hidden;
+  burger.setAttribute("aria-expanded", String(!menu.hidden));
+});
+document.addEventListener("click", e => {
+  if (!menu.hidden && !menu.contains(e.target)) menu.hidden = true;
+});
+window.addEventListener("hashchange", route);
+
+(async () => {
+  try {
+    const res = await fetch(`data/scripts.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const db = await res.json();
+    CATS = (db.categories || []).map(c => ({ ...c, scripts: c.scripts || [] }));
+    route();
+  } catch (err) {
+    console.error(err);
+    app.replaceChildren(el("div", { class: "empty" }, "Không tải được dữ liệu. Vui lòng thử lại sau."));
+  }
+})();
+</script>
+</body>
+</html>
