@@ -250,6 +250,13 @@
           "name": "KAITUN DUNGEON",
           "description": "dunglolbthan",
           "scripts": []
+        },
+        {
+          "id": "18e09f00-ef5e-496c-814c-ead8c9381689",
+          "slug": "hop-server",
+          "name": "HOP SERVER",
+          "description": "hop cung ban than",
+          "scripts": []
         }
       ]
     },
