@@ -69,6 +69,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://gitlab.com/lotongroup/script/-/raw/main/FishHub.lua\"))()",
           "updated_at": "2026-12-21T12:39:06.400Z"
+        },
+        {
+          "id": "4b772219-ba64-4959-bf29-cf32d1465494",
+          "name": "ZEN HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://www.zenhubdev.cv/api/loader/bloxfruitmainhub\"))()",
+          "updated_at": "2026-12-21T12:39:29.686Z"
         }
       ]
     },
