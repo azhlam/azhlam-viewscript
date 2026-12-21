@@ -29,6 +29,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua\"))()",
           "updated_at": "2026-12-21T12:37:10.872Z"
+        },
+        {
+          "id": "ed3432c0-2024-470b-957f-7f63d34abe3a",
+          "name": "TEDDY HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/TeddyHub.lua\"))()",
+          "updated_at": "2026-12-21T12:37:39.043Z"
         }
       ]
     },
