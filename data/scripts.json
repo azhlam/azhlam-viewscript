@@ -235,7 +235,16 @@
           "slug": "kaitun-v4-race",
           "name": "KAITUN V4 RACE",
           "description": "v4cunglolbthan",
-          "scripts": []
+          "scripts": [
+            {
+              "id": "5d20440f-c83c-400d-9b6c-2098b432654d",
+              "name": "REALKID HUB",
+              "game": "ROBLOX",
+              "description": "KAITUN V4 RACE",
+              "code": "getgenv().config = {\n    Key = \"\", -- Paste your key here\n    Language = \"vi\", -- \"vi\" / \"en\"\n    Enabled = true,\n    [\"Auto Load\"] = true, -- Reload script and restore this config after teleport.\n    FPS = 60,\n    TweenSpeed = 200, -- Maximum 200\n    Team = \"Marines\",\n    AutoTrial = true,\n    AutoUpgradeRace = true,\n    HelpGhoulV3 = false, -- Use the first two Help.Account usernames for Main's Ghoul V3 quest.\n    Main = {\n        Account = {\"\"}, --Usernames/tài khoản ex/ví dụ: {\"ccc\",\"lol\"}\n        Tier = 6,\n        Gear = \"A-B-A\", -- A = Red, B = Blue\n    },\n    Help = { Account = {\"\",\"\"}, Reset = true},--Usernames/tài khoản ex/ví dụ: {\"ccc\",\"lol\"}\n    Fruit = { Random = false, Store = false },\n    Webhook = { Enabled = false, Url = \"\", PingMode = \"Không ping\", UserId = \"\" },\n    trainingAreas = \"Bone\", -- \"Bone\" or \"Cake\"\n    HopNear = false, -- Hop when another player is within 500 studs during training\n    HopFullMoon = true, -- Hop to a Full Moon server when ready for Trial\n}\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/RealKidKaiTunV4.lua\"))()",
+              "updated_at": "2026-12-21T15:07:58.276Z"
+            }
+          ]
         },
         {
           "id": "6842b066-6d1c-488d-88ea-9c82d988f9a3",
