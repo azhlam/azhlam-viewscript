@@ -101,6 +101,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/kazzzmo/Bloxfruitsnokey/refs/heads/main/TraprealHub.lua\"))()",
           "updated_at": "2026-12-21T12:40:54.196Z"
+        },
+        {
+          "id": "953d4c3d-e35e-40fe-ba89-1ad322e0de40",
+          "name": "SUS HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/hieudz367/Sus/refs/heads/main/BloxFruits.lua\"))()",
+          "updated_at": "2026-12-21T12:41:10.902Z"
         }
       ]
     },
