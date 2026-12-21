@@ -173,7 +173,15 @@
       "slug": "main",
       "name": "99 NIGHT",
       "description": "script for 99 night",
-      "sections": []
+      "sections": [
+        {
+          "id": "1f1756a7-c06c-4701-b8c2-ede928d24647",
+          "slug": "main",
+          "name": "MAIN",
+          "description": "bulolbthan",
+          "scripts": []
+        }
+      ]
     }
   ]
 }
