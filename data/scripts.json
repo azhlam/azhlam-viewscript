@@ -45,6 +45,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://vxezestudio.online/api/scripts/script_NLtAxTb4rXVty/stream/init\"))()",
           "updated_at": "2026-12-21T12:38:04.896Z"
+        },
+        {
+          "id": "cb80b917-c34d-4a13-8be7-51009eb0f845",
+          "name": "ATHER HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://api.luarmor.net/files/v4/loaders/2529a5f9dfddd5523ca4e22f21cceffa.lua\"))()",
+          "updated_at": "2026-12-21T12:38:27.966Z"
         }
       ]
     },
