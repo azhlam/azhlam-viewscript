@@ -387,7 +387,16 @@
           "slug": "main-99-night",
           "name": "MAIN 99 NIGHT",
           "description": "",
-          "scripts": []
+          "scripts": [
+            {
+              "id": "acbff3a6-55ec-467c-bf2b-45851395b412",
+              "name": "POL HUB",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/azhlam/PolHub/main/polhub99night.lua\"))()",
+              "updated_at": "2026-12-21T15:19:08.453Z"
+            }
+          ]
         }
       ]
     }
