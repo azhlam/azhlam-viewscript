@@ -5,7 +5,16 @@
       "slug": "MAIN",
       "name": "BLOXFRUITS",
       "description": "",
-      "scripts": []
+      "scripts": [
+        {
+          "id": "566c215c-ab26-422e-9a99-c8d0d6808201",
+          "name": "LEAF HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "repeat wait() until game:IsLoaded() and game.Players.LocalPlayer\nloadstring(game:HttpGet(\"https://leaf-zeta.onrender.com/api/script\"))()",
+          "updated_at": "2026-12-21T12:28:24.290Z"
+        }
+      ]
     }
   ]
 }
