@@ -93,6 +93,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://dynexprotector.vercel.app/raw/kaitunbf\"))()",
           "updated_at": "2026-12-21T12:40:33.343Z"
+        },
+        {
+          "id": "298d3e9a-7d21-4306-9202-c3669e64cdc7",
+          "name": "TRAPREAL HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/kazzzmo/Bloxfruitsnokey/refs/heads/main/TraprealHub.lua\"))()",
+          "updated_at": "2026-12-21T12:40:54.196Z"
         }
       ]
     },
