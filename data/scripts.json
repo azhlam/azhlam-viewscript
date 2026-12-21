@@ -266,6 +266,14 @@
               "description": "DUNGEON",
               "code": "getgenv().Config = {\n    Owner = \" \",\n    Helper = {\" \"},\n\n    SelectWeapon = \"Melee\", -- Sword\n    MethodTween = true,\n    DungeonMode = \"Easy\", -- Easy / Hard / Challenge\n    StopFloor = 20,\n    PickCard = \"Melee\", -- Melee / Sword\n\n    AutoRandomFruit = false,\n    AutoStoreFruit = false,\n    BoostFPS = false,\n}\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/tawaix/TrashHub/refs/heads/main/Dungeon.lua\"))()",
               "updated_at": "2026-12-21T15:08:39.580Z"
+            },
+            {
+              "id": "a69111a2-6411-42a0-afd7-acbbe0115d30",
+              "name": "REALKID",
+              "game": "ROBLOX",
+              "description": "DUNGEON",
+              "code": "repeat task.wait() until game:IsLoaded() and game:GetService(\"Players\").LocalPlayer\nif getgenv().RealKidKaitunDungeonRunning == true or getgenv().RealKidKaitunDungeonRunning == game.JobId then\n    return\nend\n\ngetgenv().Config = getgenv().Config or {\n    Key = \"\", -- Để trống để dùng key đã lưu hoặc nhập qua UI\n    MainAccount = \"\", -- blank: join 3/4, then 2/4, then 1/4; otherwise create a pad\n    Difficulty = \"Normal\", -- Normal | Hard | Challenge\n    MinPlayers = 2,\n    Team = \"Pirates\", -- Pirates | Marines; used before moving from another place to Dungeon Hub\n    Tool = \"Melee\", -- Melee | Sword | Gun | Blox Fruit\n    -- Available: Lifesteal, All Cooldowns, HYPER!, Fruit M1 Speed, Armor, Sniper, Sword, Overflow, Gun, Melee, Fruit, Defense, Fortress\n    CardPriority = {\"Lifesteal\", \"HYPER!\"}, -- cards after Tool; left to right = higher priority\n}\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/kaitundungeon.lua\"))()",
+              "updated_at": "2026-12-21T15:09:02.432Z"
             }
           ]
         },
