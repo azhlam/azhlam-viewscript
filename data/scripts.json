@@ -163,6 +163,14 @@
               "description": "MAIN",
               "code": "loadstring(game:HttpGet(\"https://xynapse.lol/codex\"))()",
               "updated_at": "2026-12-21T12:43:18.474Z"
+            },
+            {
+              "id": "a637bba5-8ab3-469f-8f04-10016e5b8182",
+              "name": "DRAGON HUB",
+              "game": "ROBLOX",
+              "description": "HOP SERVER",
+              "code": "lua\nrepeat wait() until game:IsLoaded() and game.Players.LocalPlayer getgenv().team = \"Pirates\" loadstring(game:HttpGet(\"https://raw.githubusercontent.com/luacoder-byte/DragonHub/refs/heads/main/DragonHubHopServer.lua\"))()\n",
+              "updated_at": "2026-12-21T15:04:04.890Z"
             }
           ]
         },
