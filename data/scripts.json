@@ -179,6 +179,13 @@
           "name": "KAITUN V4 RACE",
           "description": "v4cunglolbthan",
           "scripts": []
+        },
+        {
+          "id": "6842b066-6d1c-488d-88ea-9c82d988f9a3",
+          "slug": "kaitun-max",
+          "name": "KAITUN MAX",
+          "description": "maxlbthan",
+          "scripts": []
         }
       ]
     },
