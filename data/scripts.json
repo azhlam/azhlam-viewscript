@@ -1,1 +1,11 @@
-{ "categories": [] }
+{
+  "categories": [
+    {
+      "id": "f8095ee1-0320-4777-8bcd-8e7fa8304038",
+      "slug": "MAIN",
+      "name": "BLOXFRUITS",
+      "description": "",
+      "scripts": []
+    }
+  ]
+}
