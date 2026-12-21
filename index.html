@@ -8,35 +8,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#05030a; --panel:#0d0818; --panel-2:#150d26;
-  --neon:#a855f7; --neon-2:#22d3ee; --gold:#f5c542;
-  --text:#f1ecff; --muted:#8e84ad; --line:rgba(168,85,247,.22);
-  --radius:16px;
-}
+:root{--bg:#05030a;--panel:#0d0818;--panel-2:#150d26;--neon:#a855f7;--neon-2:#22d3ee;--gold:#f5c542;--text:#f1ecff;--muted:#8e84ad;--line:rgba(168,85,247,.22);--radius:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  font-family:Rajdhani,system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--text);min-height:100vh;
-  background:
-    radial-gradient(800px 480px at 0% -10%,rgba(168,85,247,.32),transparent 60%),
-    radial-gradient(700px 480px at 100% 0%,rgba(34,211,238,.14),transparent 60%),
-    var(--bg);
-  background-attachment:fixed;
-}
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.45;
+body{font-family:Rajdhani,system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--text);min-height:100vh;
+  background:radial-gradient(800px 480px at 0% -10%,rgba(168,85,247,.32),transparent 60%),radial-gradient(700px 480px at 100% 0%,rgba(34,211,238,.14),transparent 60%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.45;
   background-image:linear-gradient(rgba(168,85,247,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(168,85,247,.07) 1px,transparent 1px);
-  background-size:48px 48px;mask-image:radial-gradient(ellipse at top,#000 30%,transparent 75%);
-}
+  background-size:48px 48px;mask-image:radial-gradient(ellipse at top,#000 30%,transparent 75%)}
 
-/* ===== Header ===== */
 header{position:sticky;top:0;z-index:10;background:rgba(5,3,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .bar{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{font-family:Orbitron,sans-serif;font-weight:900;font-size:18px;letter-spacing:.16em;text-decoration:none;white-space:nowrap;
-  background:linear-gradient(90deg,#fff,var(--neon-2),var(--neon));-webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 0 10px rgba(168,85,247,.5))}
-.crumbs{max-width:1120px;margin:auto;padding:0 20px 12px;font-size:14px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;letter-spacing:.03em}
+  background:linear-gradient(90deg,#fff,var(--neon-2),var(--neon));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(168,85,247,.5))}
+.crumbs{max-width:1120px;margin:auto;padding:0 20px 12px;font-size:14px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap}
 .crumbs:empty{display:none}
 .crumbs a{color:var(--neon-2);text-decoration:none}
 .crumbs a:hover{text-shadow:0 0 8px var(--neon-2)}
@@ -44,70 +29,54 @@ header{position:sticky;top:0;z-index:10;background:rgba(5,3,10,.82);backdrop-fil
 .burger:hover{border-color:var(--neon);box-shadow:0 0 18px rgba(168,85,247,.45)}
 .burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--text);border-radius:2px;box-shadow:0 0 6px var(--neon)}
 .burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
-.menu{position:fixed;right:20px;top:72px;background:rgba(21,13,38,.97);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:200px;z-index:20;box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 30px rgba(168,85,247,.2)}
+.menu{position:fixed;right:20px;top:72px;background:rgba(21,13,38,.97);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:200px;z-index:20;box-shadow:0 18px 50px rgba(0,0,0,.6)}
 .menu a{display:block;padding:12px 16px;color:var(--text);text-decoration:none;border-radius:9px;font-family:Orbitron,sans-serif;font-size:12px;letter-spacing:.12em}
 .menu a:hover{background:linear-gradient(90deg,rgba(168,85,247,.35),rgba(34,211,238,.12));color:#fff}
 
-/* ===== Nội dung ===== */
 main{max-width:1120px;margin:auto;padding:24px 20px 100px}
 .hero{padding:20px 0 36px;margin-bottom:28px;border-bottom:1px solid var(--line);position:relative}
 .hero::after{content:"";position:absolute;left:0;bottom:-1px;width:120px;height:3px;background:linear-gradient(90deg,var(--neon),var(--neon-2));box-shadow:0 0 14px var(--neon)}
 .eyebrow{font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:.3em;color:var(--neon-2);text-transform:uppercase;margin-bottom:10px}
-h1{font-family:Orbitron,sans-serif;font-weight:900;font-size:clamp(24px,4vw,38px);letter-spacing:.04em;line-height:1.15;
-  background:linear-gradient(90deg,#fff,#d8b4fe 40%,var(--neon-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-family:Orbitron,sans-serif;font-weight:900;font-size:clamp(24px,4vw,38px);letter-spacing:.04em;line-height:1.15;background:linear-gradient(90deg,#fff,#d8b4fe 40%,var(--neon-2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--muted);margin-top:10px;font-size:18px;max-width:640px}
 
-/* Lưới danh mục */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
-
-/* Thẻ danh mục */
+.list{display:flex;flex-direction:column;gap:12px}
 .card{position:relative;display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:200px;text-align:left;font:inherit;color:inherit;cursor:pointer;overflow:hidden;
-  background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px;
-  transition:transform .25s,border-color .25s,box-shadow .25s}
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .25s,border-color .25s,box-shadow .25s}
 .card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--neon),var(--neon-2));opacity:.7}
 .card:hover{transform:translateY(-4px);border-color:var(--neon);box-shadow:0 14px 45px -12px rgba(168,85,247,.7)}
 .card:focus-visible{outline:2px solid var(--neon-2);outline-offset:3px}
-.card-ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:auto;
-  font-family:Orbitron,sans-serif;font-weight:900;font-size:19px;color:#fff;background:linear-gradient(135deg,var(--neon),var(--neon-2));box-shadow:0 0 20px rgba(168,85,247,.45)}
+.card-ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:auto;font-family:Orbitron,sans-serif;font-weight:900;font-size:19px;color:#fff;background:linear-gradient(135deg,var(--neon),var(--neon-2));box-shadow:0 0 20px rgba(168,85,247,.45)}
 .card h3{font-family:Orbitron,sans-serif;font-size:16px;letter-spacing:.06em;margin:18px 0 6px}
 .card p{color:var(--muted);font-size:16px;line-height:1.45;flex:1}
 .card-foot{margin-top:16px;display:flex;justify-content:space-between;align-items:center;width:100%}
-.card-foot .arrow{font-family:Orbitron,sans-serif;color:var(--neon-2);font-size:20px;transition:transform .2s}
+.arrow{font-family:Orbitron,sans-serif;color:var(--neon-2);font-size:20px;transition:transform .2s}
 .card:hover .arrow{transform:translateX(4px)}
-
-/* Danh sách script */
-.list{display:flex;flex-direction:column;gap:12px}
 .list .card{min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:18px;padding:20px 22px}
 .list .card::before{width:3px;height:auto;top:0;bottom:0;left:0;right:auto;background:linear-gradient(180deg,var(--neon),var(--neon-2))}
 .list .card-body{flex:1;min-width:0}
 .list .card h3{margin:0 0 4px}
 .list .card p{flex:none}
 
-/* Tag */
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.tag{font-family:Orbitron,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--gold);border:1px solid rgba(245,197,66,.4);background:rgba(245,197,66,.06);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tag{font-family:Orbitron,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(245,197,66,.4);background:rgba(245,197,66,.06);padding:4px 10px;border-radius:999px;white-space:nowrap}
 .tag.game{color:var(--neon-2);border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.06)}
 
-/* Trang chi tiết script */
 .panel{position:relative;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:28px;overflow:hidden;box-shadow:0 0 60px rgba(168,85,247,.12)}
 .panel::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--neon),var(--neon-2),var(--gold))}
 .panel-head{padding-bottom:22px;border-bottom:1px solid var(--line)}
 .panel-head .sub{font-size:17px;margin-top:8px}
 .code-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 10px;flex-wrap:wrap}
 .code-bar span{font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:.2em;color:var(--neon-2);text-transform:uppercase}
-.btn{font-family:Orbitron,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;color:#fff;cursor:pointer;border:0;border-radius:12px;padding:12px 22px;
-  background:linear-gradient(135deg,var(--neon),var(--neon-2));box-shadow:0 0 20px rgba(168,85,247,.45);transition:.2s}
+.btn{font-family:Orbitron,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;color:#fff;cursor:pointer;border:0;border-radius:12px;padding:12px 22px;background:linear-gradient(135deg,var(--neon),var(--neon-2));box-shadow:0 0 20px rgba(168,85,247,.45);transition:.2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 0 32px rgba(34,211,238,.55)}
 pre{background:#030208;border:1px solid var(--line);border-left:3px solid var(--neon);border-radius:14px;padding:20px;overflow:auto;max-height:560px}
 code{font-family:Consolas,monospace;font-size:14px;line-height:1.65;color:#dccfff;white-space:pre}
 
-/* Trạng thái trống */
 .empty{color:var(--muted);text-align:center;padding:64px 20px;border:1px dashed var(--line);border-radius:var(--radius);background:rgba(13,8,24,.5);font-family:Orbitron,sans-serif;font-size:12px;letter-spacing:.12em}
-
 footer{text-align:center;color:var(--muted);font-family:Orbitron,sans-serif;font-size:10px;letter-spacing:.2em;padding:28px 0 40px}
 
-/* ===== Điện thoại ===== */
 @media (max-width:640px){
   .bar{padding:12px 16px}
   .crumbs{padding:0 16px 12px}
@@ -170,23 +139,30 @@ function fmtDate(iso) {
   return iso ? new Date(iso).toLocaleDateString("vi-VN") : "";
 }
 
+const countScripts = sections => sections.reduce((n, s) => n + s.scripts.length, 0);
+
+// Mỗi cấp đều có thể bấm vào: #cat, #cat/section, #cat/section/script
+function go(...parts) {
+  location.hash = parts.join("/");
+}
+
 function renderHome() {
   setCrumbs([{ label: "Trang chủ" }]);
-  const total = CATS.reduce((n, c) => n + c.scripts.length, 0);
+  const total = CATS.reduce((n, c) => n + countScripts(c.sections), 0);
   app.replaceChildren(
     el("section", { class: "hero" },
       el("div", { class: "eyebrow" }, `${CATS.length} danh mục · ${total} script`),
       el("h1", {}, "CHỌN DANH MỤC"),
-      el("p", { class: "sub" }, "Chọn một danh mục để xem các script đã được chia sẻ.")),
+      el("p", { class: "sub" }, "Chọn một danh mục để xem các mục con và script bên trong.")),
     CATS.length === 0
       ? el("div", { class: "empty" }, "CHƯA CÓ DANH MỤC NÀO")
       : el("section", { class: "grid" }, ...CATS.map(cat =>
-          el("button", { class: "card", on: { click: () => (location.hash = cat.slug) } },
+          el("button", { class: "card", on: { click: () => go(cat.slug) } },
             el("div", { class: "card-ico" }, (cat.name || "?").charAt(0).toUpperCase()),
             el("h3", {}, cat.name),
             el("p", {}, cat.description || ""),
             el("div", { class: "card-foot" },
-              el("span", { class: "tag" }, `${cat.scripts.length} script`),
+              el("span", { class: "tag" }, `${cat.sections.length} mục · ${countScripts(cat.sections)} script`),
               el("span", { class: "arrow", "aria-hidden": "true" }, "›")))))
   );
 }
@@ -195,28 +171,52 @@ function renderCategory(cat) {
   setCrumbs([{ label: "Trang chủ", href: "#" }, { label: cat.name }]);
   app.replaceChildren(
     el("section", { class: "hero" },
-      el("div", { class: "eyebrow" }, `Danh mục · ${cat.scripts.length} script`),
+      el("div", { class: "eyebrow" }, `Danh mục · ${cat.sections.length} mục`),
       el("h1", {}, cat.name),
       el("p", { class: "sub" }, cat.description || "")),
-    cat.scripts.length === 0
+    cat.sections.length === 0
+      ? el("div", { class: "empty" }, "CHƯA CÓ MỤC NÀO TRONG DANH MỤC NÀY")
+      : el("section", { class: "grid" }, ...cat.sections.map(sec =>
+          el("button", { class: "card", on: { click: () => go(cat.slug, sec.id) } },
+            el("div", { class: "card-ico" }, (sec.name || "?").charAt(0).toUpperCase()),
+            el("h3", {}, sec.name),
+            el("p", {}, sec.description || ""),
+            el("div", { class: "card-foot" },
+              el("span", { class: "tag" }, `${sec.scripts.length} script`),
+              el("span", { class: "arrow", "aria-hidden": "true" }, "›")))))
+  );
+}
+
+function renderSection(cat, sec) {
+  setCrumbs([
+    { label: "Trang chủ", href: "#" },
+    { label: cat.name, href: `#${cat.slug}` },
+    { label: sec.name }
+  ]);
+  app.replaceChildren(
+    el("section", { class: "hero" },
+      el("div", { class: "eyebrow" }, `${cat.name} · ${sec.scripts.length} script`),
+      el("h1", {}, sec.name),
+      el("p", { class: "sub" }, sec.description || "")),
+    sec.scripts.length === 0
       ? el("div", { class: "empty" }, "CHƯA CÓ SCRIPT TRONG MỤC NÀY")
-      : el("section", { class: "list" }, ...cat.scripts.map(s =>
-          el("button", { class: "card", on: { click: () => (location.hash = `${cat.slug}/${s.id}`) } },
+      : el("section", { class: "list" }, ...sec.scripts.map(s =>
+          el("button", { class: "card", on: { click: () => go(cat.slug, sec.id, s.id) } },
             el("div", { class: "card-body" },
               el("h3", {}, s.name),
               el("p", {}, s.description || ""),
               el("div", { class: "tags" },
                 s.game ? el("span", { class: "tag game" }, s.game) : null,
                 el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`))),
-            el("span", { class: "arrow-wrap" },
-              el("span", { class: "arrow", "aria-hidden": "true" }, "›")))))
+            el("span", { class: "arrow-wrap" }, el("span", { class: "arrow", "aria-hidden": "true" }, "›")))))
   );
 }
 
-function renderScript(cat, s) {
+function renderScript(cat, sec, s) {
   setCrumbs([
     { label: "Trang chủ", href: "#" },
     { label: cat.name, href: `#${cat.slug}` },
+    { label: sec.name, href: `#${cat.slug}/${sec.id}` },
     { label: s.name }
   ]);
   const copyBtn = el("button", { class: "btn", type: "button" }, "SAO CHÉP");
@@ -233,7 +233,7 @@ function renderScript(cat, s) {
   app.replaceChildren(
     el("div", { class: "panel" },
       el("div", { class: "panel-head" },
-        el("div", { class: "eyebrow" }, cat.name),
+        el("div", { class: "eyebrow" }, `${cat.name} · ${sec.name}`),
         el("h1", {}, s.name),
         el("p", { class: "sub" }, s.description || ""),
         el("div", { class: "tags" },
@@ -245,12 +245,15 @@ function renderScript(cat, s) {
 }
 
 function route() {
-  const [catSlug, scriptId] = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
-  if (!catSlug) return renderHome();
+  const [catSlug, secId, scriptId] = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   const cat = CATS.find(c => c.slug === catSlug);
   if (!cat) return renderHome();
-  const s = scriptId ? cat.scripts.find(x => x.id === scriptId) : null;
-  return s ? renderScript(cat, s) : renderCategory(cat);
+  if (!secId) return renderCategory(cat);
+  const sec = cat.sections.find(x => x.id === secId);
+  if (!sec) return renderCategory(cat);
+  if (!scriptId) return renderSection(cat, sec);
+  const s = sec.scripts.find(x => x.id === scriptId);
+  return s ? renderScript(cat, sec, s) : renderSection(cat, sec);
 }
 
 burger.addEventListener("click", e => {
@@ -263,12 +266,22 @@ document.addEventListener("click", e => {
 });
 window.addEventListener("hashchange", route);
 
+// Chuẩn hóa dữ liệu: danh mục cũ có script trực tiếp sẽ được gom vào mục "Chung"
+function normalize(db) {
+  return (db.categories || []).map(c => {
+    let sections = c.sections || [];
+    if (!c.sections && Array.isArray(c.scripts)) {
+      sections = [{ id: "chung", slug: "chung", name: "Chung", description: "", scripts: c.scripts }];
+    }
+    return { ...c, sections: sections.map(sec => ({ ...sec, scripts: sec.scripts || [] })) };
+  });
+}
+
 (async () => {
   try {
     const res = await fetch(`data/scripts.json?t=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const db = await res.json();
-    CATS = (db.categories || []).map(c => ({ ...c, scripts: c.scripts || [] }));
+    CATS = normalize(await res.json());
     route();
   } catch (err) {
     console.error(err);
