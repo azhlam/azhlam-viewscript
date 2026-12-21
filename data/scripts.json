@@ -171,7 +171,16 @@
           "slug": "pvp",
           "name": "PVP",
           "description": "pvpvslolbthan",
-          "scripts": []
+          "scripts": [
+            {
+              "id": "5c1de4cb-d79e-406d-9dc2-99021997ff95",
+              "name": "TEDDY AUTO BOUNTY",
+              "game": "ROBLOX",
+              "description": "PVP",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/TeddyHub-AutoBounty-Ezz\"))()",
+              "updated_at": "2026-12-21T14:59:45.182Z"
+            }
+          ]
         },
         {
           "id": "0d0359bf-6429-48d4-9def-bec739024c50",
