@@ -275,6 +275,14 @@
               "description": "",
               "code": "getgenv().Config = {\n\n    Team = \"Pirates\",\n\n    FastTween = true,\n\n    AutoHop = false,\n\n    HopWhenIdle = false,\n\n    FpsBoost = false,\n\n    FpsCap = 60,\n\n    RemoveSFX = true,\n\n    BlockAcc = true,\n\n    BlackScreen = false,\n\n    DisableIslandLOD = false,\n\n    [\"Buy Haki\"] = {\n\n        Skyjump = true,\n\n        Buso = true,\n\n        Soru = true,\n\n        Observation = true\n\n    },\n\n    CursedDualKatana = true,\n\n    SoulGuitar = true,\n\n    FarmBoneForx2EXP = false,\n\n    [\"Auto Hop API\"] = {\n\n        RipIndra = true,\n\n        DoughKing = true,\n\n        FullMoon = true,\n\n        Darkbeard = true,\n\n        SoulReaper = true,\n\n        CakePrince = true,\n\n        PirateRaid = true\n\n    },\n\n    WebhookEnabled = false,\n\n    WebhookUrl = \"\",\n\n    WebhookIntervalMinutes = 5\n\n}\n\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/flametest08-lgtm/kshub/refs/heads/main/kshubkaitun.lua\"))()",
               "updated_at": "2026-12-21T15:10:49.508Z"
+            },
+            {
+              "id": "c45db5d5-b8ff-4c45-83f9-399691cf16bc",
+              "name": "DYNEX HUB",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://dynexprotector.vercel.app/raw/kaitunbf\"))()",
+              "updated_at": "2026-12-21T15:11:14.563Z"
             }
           ]
         },
