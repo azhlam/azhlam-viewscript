@@ -21,6 +21,14 @@
           "description": "main",
           "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/duczsitink/Vinh-Yeager/refs/heads/main/yeagerv2.lua\"))()",
           "updated_at": "2026-12-21T12:36:32.388Z"
+        },
+        {
+          "id": "16e2052f-80d3-4605-8994-413b4601c034",
+          "name": "GRAVITY HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua\"))()",
+          "updated_at": "2026-12-21T12:37:10.872Z"
         }
       ]
     },
