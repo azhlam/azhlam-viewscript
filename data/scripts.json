@@ -443,6 +443,14 @@
               "description": "",
               "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/7yd7/Hub/refs/heads/Branch/GUIS/Emotes.lua\"))()",
               "updated_at": "2026-12-21T15:25:39.957Z"
+            },
+            {
+              "id": "2f24b46f-5131-4448-a2b8-2bc0ff35669a",
+              "name": "MOD SKIN ( MOD TRANG PHỤC )",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://scriptblox.com/raw/Universal-Script-Avatar-Copier-231547\"))()",
+              "updated_at": "2026-12-21T15:26:15.910Z"
             }
           ]
         }
