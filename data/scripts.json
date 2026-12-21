@@ -307,6 +307,14 @@
               "description": "",
               "code": "getgenv().Configs = {\n    [\"Key\"] = \"\"; -- Để trống để dùng key đã lưu hoặc nhập qua UI\n    [\"Quest\"] = {\n        [\"Evo Race V1\"] = true;\n        [\"Evo Race V2\"] = true;\n        [\"RGB Haki\"] = true;\n        [\"Pull Lerver\"] = true;\n    };\n    Sword = {\n        \"Dual-Headed Blade\";\n        \"Smoke Admiral\";\n        \"Wardens Sword\";\n        \"Cutlass\";\n        \"Katana\";\n        \"Dual Katana\";\n        \"Triple Katana\";\n        \"Iron Mace\";\n        \"Saber\";\n        \"Pole (1st Form)\";\n        \"Gravity Blade\";\n        \"Longsword\";\n        \"Rengoku\";\n        \"Midnight Blade\";\n        \"Soul Cane\";\n        \"Bisento\";\n        \"Yama\";\n        \"Tushita\";\n        \"Cursed Dual Katana\";\n    };\n    Gun = {\n        \"Skull Guitar\";\n        \"Kabucha\";\n        \"Venom Bow\";\n        \"Musket\";\n        \"Flintlock\";\n        \"Refined Slingshot\"; \n        \"Magma Blaster\";\n        \"Dual Flintlock\";\n        \"Cannon\";\n        \"Bizarre Revolver\";\n        \"Bazooka\";\n    };\n    [\"Auto Active Race V4\"] = true;\n    [\"FPS Limit\"] = 60;\n    [\"Auto Load\"] = true;\n    [\"Boost FPS\"] = true;\n    [\"Hop Fruits\"] = true; -- Bật để hop tìm trái 1M lên sea 3\n    [\"Hop Near\"] = {Enabled = false; Distance = 500;};-- Hop khi có người chơi khác ở gần i'm gay\n    [\"Webhook\"] = {\n        [\"URL\"] = \"\"; -- Discord webhook URL; để trống để tắt\n        [\"Interval\"] = 300; -- Gửi báo cáo mỗi 300 giây\n    };\n};\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/kaitun.lua\"))()",
               "updated_at": "2026-12-21T15:12:17.934Z"
+            },
+            {
+              "id": "dcdffbfa-3f6f-438e-b224-704a3566bf89",
+              "name": "TEDDY HUB",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/TeddyHub-kaitunBF.lua\"))()",
+              "updated_at": "2026-12-21T15:12:35.070Z"
             }
           ]
         },
