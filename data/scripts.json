@@ -203,6 +203,14 @@
               "description": "PVP",
               "code": "script_key = \"KEY\"; -- A key might be required, if not, delete this line.\nloadstring(game:HttpGet(\"https://api.luarmor.net/files/v4/loaders/2d13a87a8888ac891be16a39e6964a85.lua\"))()",
               "updated_at": "2026-12-21T15:01:33.576Z"
+            },
+            {
+              "id": "da36b046-82ce-4475-ae47-cb2de8eb64e1",
+              "name": "NIGHT HUB AUTO BOUNTY",
+              "game": "ROBLOX",
+              "description": "PVP",
+              "code": "getgenv().ConfigAutoBounty = {\n\n    Team = \"Pirates\", -- Pirates / Marines\n\n    Settings = {\n\n        SkipRaceV4 = true,\n\n        SkipRace = {\"Shark\"},\n\n        SkipFruits = {\"Kitsune-Kitsune\", \"Buddha-Buddha\", \"Leopard-Leopard\", \"Yeti-Yeti\"},\n\n        AutoTurnV4 = true,\n\n        AutoTurnV3 = true,\n\n        SpectateTarget = true,\n\n        DodgeSkills = {\"Kitsune.C\", \"Kitsune.ZTransformed\", \"Ghoul.Grab\", \"Ghoul.Tentacle\", \"Portal.XInit\", \"Door.X\", \"CursedDualKatana.Z\", \"CursedDualKatana.X\", \"TrueTripleKatana.Skill2\", \"SoulGuitar.Z\", \"SoulGuitar.XChargeUp\"},\n\n        SkipSeaEvent = true,\n\n        InstantTP = false, -- Need Gravity fruit with 100+ mastery\n\n        SafeMode = {true, 30, 50} -- Enabled, low health(%), max health(%)\n\n    },\n\n    Weapons = {\n\n        Melee = {\n\n            true, -- Enabled\n\n            {true, 0.0, 0.1}, -- Z, hold, delay\n\n            {true, 0.0, 0.1}, -- X, hold, delay\n\n            {true, 0.0, 0.1}, -- C, hold, delay\n\n        },\n\n        Sword = {\n\n            true, -- Enabled\n\n            {true, 0.0, 0.1}, -- Z, hold, delay\n\n            {true, 0.0, 0.1}, -- X, hold, delay\n\n        },\n\n        Gun = {\n\n            true, -- Enabled\n\n            {true, 0.0, 0.1}, -- Z, hold, delay\n\n            {true, 0.0, 0.1}, -- X, hold, delay\n\n        },\n\n        [\"Blox Fruit\"] = {\n\n            true, -- Enabled\n\n            {true, 0.0, 0.1}, -- Z, hold, delay\n\n            {true, 0.0, 0.1}, -- X, hold, delay\n\n            {true, 0.0, 0.1}, -- C, hold, delay\n\n            {true, 0.0, 0.1}, -- V, hold, delay\n\n            {true, 0.0, 0.1}, -- F, hold, delay\n\n        },\n\n    },\n\n    Webhooks = {false, \"\"}, -- Enabled, webhook url\n\n    BountyLock = {false, 30000000} -- Enabled, max bounty\n\n}\n\nloadstring(game:HttpGet(\"https://nighthub.site/s/AutoBounty.lua\"))()",
+              "updated_at": "2026-12-21T15:02:04.891Z"
             }
           ]
         },
