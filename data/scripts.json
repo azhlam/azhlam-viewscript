@@ -219,6 +219,14 @@
               "description": "PVP",
               "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/JustParadozCode/CentuDox-PVP/refs/heads/main/CentuDox.xyz\"))()",
               "updated_at": "2026-12-21T15:02:32.800Z"
+            },
+            {
+              "id": "9632b5f5-6c45-44c6-a322-7001b19df964",
+              "name": "HERMANOS'DEV",
+              "game": "ROBLOX",
+              "description": "PVP",
+              "code": "local script_mode = \"PVP\" -- PVP, FARM\n\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/hermanos-dev/hermanos-hub/refs/heads/main/Loader.lua\"))()",
+              "updated_at": "2026-12-21T15:03:07.137Z"
             }
           ]
         },
