@@ -149,6 +149,14 @@
           "description": "MAIN",
           "code": "getgenv().Settings = { JoinTeam = true, Team = \"Marines\" }\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/kiddohiru/Source/main/BloxFruits.lua\"))()\n",
           "updated_at": "2026-12-21T12:43:01.538Z"
+        },
+        {
+          "id": "c51727d4-f5b4-41bc-9165-e439501e3c0e",
+          "name": "XYNAPSE HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://xynapse.lol/codex\"))()",
+          "updated_at": "2026-12-21T12:43:18.474Z"
         }
       ]
     },
