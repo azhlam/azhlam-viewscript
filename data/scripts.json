@@ -283,6 +283,14 @@
               "description": "",
               "code": "loadstring(game:HttpGet(\"https://dynexprotector.vercel.app/raw/kaitunbf\"))()",
               "updated_at": "2026-12-21T15:11:14.563Z"
+            },
+            {
+              "id": "79e1585e-fd92-4edf-876f-887063d8a3bb",
+              "name": "MAX KAITUN",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/kairvip903/Kaitunmaxlevel/main/Kaitunmax\"))()",
+              "updated_at": "2026-12-21T15:11:32.700Z"
             }
           ]
         },
