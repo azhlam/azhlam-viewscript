@@ -427,7 +427,16 @@
           "slug": "touch",
           "name": "TOUCH",
           "description": "That's right, click on me.",
-          "scripts": []
+          "scripts": [
+            {
+              "id": "7b3466a1-e31b-453b-b6f5-066faf425f5b",
+              "name": "FIX LAG AZHLAM",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/azhlam/fixlag/refs/heads/main/lua\"))()",
+              "updated_at": "2026-12-21T15:24:14.637Z"
+            }
+          ]
         }
       ]
     }
