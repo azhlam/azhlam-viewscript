@@ -13,6 +13,14 @@
           "description": "MAIN",
           "code": "repeat wait() until game:IsLoaded() and game.Players.LocalPlayer\nloadstring(game:HttpGet(\"https://leaf-zeta.onrender.com/api/script\"))()",
           "updated_at": "2026-12-21T12:28:32.936Z"
+        },
+        {
+          "id": "7c2edbfb-56f7-403a-a500-b7e680ad6f30",
+          "name": "YEAGER V2 HUB",
+          "game": "ROBLOX",
+          "description": "main",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/duczsitink/Vinh-Yeager/refs/heads/main/yeagerv2.lua\"))()",
+          "updated_at": "2026-12-21T12:36:32.388Z"
         }
       ]
     },
