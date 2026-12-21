@@ -201,7 +201,15 @@
       "slug": "main",
       "name": "99 NIGHT",
       "description": "script for 99 night",
-      "sections": []
+      "sections": [
+        {
+          "id": "55d20f36-8bb9-41ed-b3ef-3bdf5751a8e7",
+          "slug": "main-99-night",
+          "name": "MAIN 99 NIGHT",
+          "description": "",
+          "scripts": []
+        }
+      ]
     }
   ]
 }
