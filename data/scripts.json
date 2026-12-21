@@ -395,6 +395,14 @@
               "description": "",
               "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/azhlam/PolHub/main/polhub99night.lua\"))()",
               "updated_at": "2026-12-21T15:19:08.453Z"
+            },
+            {
+              "id": "24a1cd2a-db11-44e9-a244-1df50227c3bb",
+              "name": "RINGTA HUB",
+              "game": "ROBLOX",
+              "description": "",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/wehibuyfgyuwe/99nights.github.io/refs/heads/main/ringta.lua\"))()",
+              "updated_at": "2026-12-21T15:19:28.161Z"
             }
           ]
         }
