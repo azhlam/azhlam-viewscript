@@ -109,6 +109,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/hieudz367/Sus/refs/heads/main/BloxFruits.lua\"))()",
           "updated_at": "2026-12-21T12:41:10.902Z"
+        },
+        {
+          "id": "56403161-29d1-49b6-bf41-1719b3c8ebe4",
+          "name": "PROJECT MOMMY HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/kazzzmo/bloxfr/refs/heads/main/momom.lua\"))()",
+          "updated_at": "2026-12-21T12:41:33.711Z"
         }
       ]
     },
