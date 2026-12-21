@@ -172,6 +172,13 @@
           "name": "PVP",
           "description": "pvpvslolbthan",
           "scripts": []
+        },
+        {
+          "id": "0d0359bf-6429-48d4-9def-bec739024c50",
+          "slug": "kaitun-v4-race",
+          "name": "KAITUN V4 RACE",
+          "description": "v4cunglolbthan",
+          "scripts": []
         }
       ]
     },
