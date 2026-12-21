@@ -173,15 +173,7 @@
       "slug": "main",
       "name": "99 NIGHT",
       "description": "script for 99 night",
-      "sections": [
-        {
-          "id": "28b9ac7a-afe2-434a-8ae0-c49680ff8912",
-          "slug": "chung",
-          "name": "Chung",
-          "description": "",
-          "scripts": []
-        }
-      ]
+      "sections": []
     }
   ]
 }
