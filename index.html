@@ -2,56 +2,138 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AZHLAM - SCRIPT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07050d;--panel:#120c1f;--panel-2:#1b1232;--line:rgba(167,139,250,.18);--accent:#8b5cf6;--accent-2:#c084fc;--gold:#e9c46a;--text:#ece7f7;--muted:#9a8fb8}
+:root{
+  --bg:#05030a; --panel:#0d0818; --panel-2:#150d26;
+  --neon:#a855f7; --neon-2:#22d3ee; --gold:#f5c542;
+  --text:#f1ecff; --muted:#8e84ad; --line:rgba(168,85,247,.22);
+  --radius:16px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,sans-serif;color:var(--text);min-height:100vh;background:radial-gradient(900px 500px at 8% -8%,rgba(139,92,246,.28),transparent 60%),var(--bg)}
-header{position:sticky;top:0;z-index:10;background:rgba(7,5,13,.9);border-bottom:1px solid var(--line)}
-.bar{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:16px}
-.brand{font-weight:800;font-size:20px;letter-spacing:.14em;text-decoration:none;background:linear-gradient(90deg,var(--accent-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
-.crumbs{flex:1;font-size:14px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
-.crumbs a{color:var(--accent-2);text-decoration:none}
-.burger{position:relative;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;flex-shrink:0}
-.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--text);border-radius:2px}
-.burger span:nth-child(1){top:13px}.burger span:nth-child(2){top:20px}.burger span:nth-child(3){top:27px}
-.menu{position:fixed;right:20px;top:66px;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:170px;z-index:20}
-.menu a{display:block;padding:10px 14px;color:var(--text);text-decoration:none;border-radius:8px;font-size:14px}
-.menu a:hover{background:rgba(139,92,246,.2)}
-main{max-width:1100px;margin:auto;padding:36px 20px 90px}
-h1{font-size:26px;margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:28px;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+html{scroll-behavior:smooth}
+body{
+  font-family:Rajdhani,system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--text);min-height:100vh;
+  background:
+    radial-gradient(800px 480px at 0% -10%,rgba(168,85,247,.32),transparent 60%),
+    radial-gradient(700px 480px at 100% 0%,rgba(34,211,238,.14),transparent 60%),
+    var(--bg);
+  background-attachment:fixed;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.45;
+  background-image:linear-gradient(rgba(168,85,247,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(168,85,247,.07) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:radial-gradient(ellipse at top,#000 30%,transparent 75%);
+}
+
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:10;background:rgba(5,3,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:Orbitron,sans-serif;font-weight:900;font-size:18px;letter-spacing:.16em;text-decoration:none;white-space:nowrap;
+  background:linear-gradient(90deg,#fff,var(--neon-2),var(--neon));-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 10px rgba(168,85,247,.5))}
+.crumbs{max-width:1120px;margin:auto;padding:0 20px 12px;font-size:14px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;letter-spacing:.03em}
+.crumbs:empty{display:none}
+.crumbs a{color:var(--neon-2);text-decoration:none}
+.crumbs a:hover{text-shadow:0 0 8px var(--neon-2)}
+.burger{position:relative;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--panel);cursor:pointer;flex-shrink:0;transition:.2s}
+.burger:hover{border-color:var(--neon);box-shadow:0 0 18px rgba(168,85,247,.45)}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--text);border-radius:2px;box-shadow:0 0 6px var(--neon)}
+.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
+.menu{position:fixed;right:20px;top:72px;background:rgba(21,13,38,.97);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:200px;z-index:20;box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 30px rgba(168,85,247,.2)}
+.menu a{display:block;padding:12px 16px;color:var(--text);text-decoration:none;border-radius:9px;font-family:Orbitron,sans-serif;font-size:12px;letter-spacing:.12em}
+.menu a:hover{background:linear-gradient(90deg,rgba(168,85,247,.35),rgba(34,211,238,.12));color:#fff}
+
+/* ===== Nội dung ===== */
+main{max-width:1120px;margin:auto;padding:24px 20px 100px}
+.hero{padding:20px 0 36px;margin-bottom:28px;border-bottom:1px solid var(--line);position:relative}
+.hero::after{content:"";position:absolute;left:0;bottom:-1px;width:120px;height:3px;background:linear-gradient(90deg,var(--neon),var(--neon-2));box-shadow:0 0 14px var(--neon)}
+.eyebrow{font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:.3em;color:var(--neon-2);text-transform:uppercase;margin-bottom:10px}
+h1{font-family:Orbitron,sans-serif;font-weight:900;font-size:clamp(24px,4vw,38px);letter-spacing:.04em;line-height:1.15;
+  background:linear-gradient(90deg,#fff,#d8b4fe 40%,var(--neon-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin-top:10px;font-size:18px;max-width:640px}
+
+/* Lưới danh mục */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+
+/* Thẻ danh mục */
+.card{position:relative;display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:200px;text-align:left;font:inherit;color:inherit;cursor:pointer;overflow:hidden;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  transition:transform .25s,border-color .25s,box-shadow .25s}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--neon),var(--neon-2));opacity:.7}
+.card:hover{transform:translateY(-4px);border-color:var(--neon);box-shadow:0 14px 45px -12px rgba(168,85,247,.7)}
+.card:focus-visible{outline:2px solid var(--neon-2);outline-offset:3px}
+.card-ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:auto;
+  font-family:Orbitron,sans-serif;font-weight:900;font-size:19px;color:#fff;background:linear-gradient(135deg,var(--neon),var(--neon-2));box-shadow:0 0 20px rgba(168,85,247,.45)}
+.card h3{font-family:Orbitron,sans-serif;font-size:16px;letter-spacing:.06em;margin:18px 0 6px}
+.card p{color:var(--muted);font-size:16px;line-height:1.45;flex:1}
+.card-foot{margin-top:16px;display:flex;justify-content:space-between;align-items:center;width:100%}
+.card-foot .arrow{font-family:Orbitron,sans-serif;color:var(--neon-2);font-size:20px;transition:transform .2s}
+.card:hover .arrow{transform:translateX(4px)}
+
+/* Danh sách script */
 .list{display:flex;flex-direction:column;gap:12px}
-.card{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:20px;transition:.2s}
-.card:hover{border-color:var(--accent);transform:translateY(-3px)}
-.card h3{font-size:17px;margin-bottom:6px}
-.card p{color:var(--muted);font-size:14px;line-height:1.5}
-.row{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.arrow{color:var(--accent-2);font-size:22px}
-.tag{display:inline-block;margin:12px 8px 0 0;font-size:12px;color:var(--gold);border:1px solid rgba(233,196,106,.35);padding:3px 10px;border-radius:999px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
-.code-head{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}
-.code-head span{color:var(--muted);font-size:13px}
-.btn{font:inherit;font-weight:600;color:#fff;cursor:pointer;border:0;border-radius:10px;padding:10px 18px;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
-pre{background:#05030a;border:1px solid var(--line);border-radius:12px;padding:18px;overflow:auto;max-height:520px}
-code{font-family:Consolas,monospace;font-size:13.5px;line-height:1.6;color:#d8ccff;white-space:pre}
-.empty{color:var(--muted);text-align:center;padding:60px 0;border:1px dashed var(--line);border-radius:16px}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 40px}
+.list .card{min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:18px;padding:20px 22px}
+.list .card::before{width:3px;height:auto;top:0;bottom:0;left:0;right:auto;background:linear-gradient(180deg,var(--neon),var(--neon-2))}
+.list .card-body{flex:1;min-width:0}
+.list .card h3{margin:0 0 4px}
+.list .card p{flex:none}
+
+/* Tag */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{font-family:Orbitron,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--gold);border:1px solid rgba(245,197,66,.4);background:rgba(245,197,66,.06);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.tag.game{color:var(--neon-2);border-color:rgba(34,211,238,.4);background:rgba(34,211,238,.06)}
+
+/* Trang chi tiết script */
+.panel{position:relative;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:28px;overflow:hidden;box-shadow:0 0 60px rgba(168,85,247,.12)}
+.panel::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--neon),var(--neon-2),var(--gold))}
+.panel-head{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.panel-head .sub{font-size:17px;margin-top:8px}
+.code-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 10px;flex-wrap:wrap}
+.code-bar span{font-family:Orbitron,sans-serif;font-size:11px;letter-spacing:.2em;color:var(--neon-2);text-transform:uppercase}
+.btn{font-family:Orbitron,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;color:#fff;cursor:pointer;border:0;border-radius:12px;padding:12px 22px;
+  background:linear-gradient(135deg,var(--neon),var(--neon-2));box-shadow:0 0 20px rgba(168,85,247,.45);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 32px rgba(34,211,238,.55)}
+pre{background:#030208;border:1px solid var(--line);border-left:3px solid var(--neon);border-radius:14px;padding:20px;overflow:auto;max-height:560px}
+code{font-family:Consolas,monospace;font-size:14px;line-height:1.65;color:#dccfff;white-space:pre}
+
+/* Trạng thái trống */
+.empty{color:var(--muted);text-align:center;padding:64px 20px;border:1px dashed var(--line);border-radius:var(--radius);background:rgba(13,8,24,.5);font-family:Orbitron,sans-serif;font-size:12px;letter-spacing:.12em}
+
+footer{text-align:center;color:var(--muted);font-family:Orbitron,sans-serif;font-size:10px;letter-spacing:.2em;padding:28px 0 40px}
+
+/* ===== Điện thoại ===== */
+@media (max-width:640px){
+  .bar{padding:12px 16px}
+  .crumbs{padding:0 16px 12px}
+  main{padding:20px 16px 80px}
+  .hero{padding:12px 0 26px;margin-bottom:22px}
+  .grid{grid-template-columns:1fr}
+  .list .card{flex-direction:column;align-items:flex-start}
+  .list .arrow-wrap{display:none}
+  .panel{padding:20px}
+  .btn{width:100%}
+  .code-bar{flex-direction:column;align-items:stretch}
+  .code-bar span{text-align:center}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="bar">
     <a class="brand" href="#">AZHLAM - SCRIPT</a>
-    <nav class="crumbs" id="crumbs"></nav>
     <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
+  <nav class="crumbs" id="crumbs"></nav>
 </header>
-<div class="menu" id="menu" hidden><a id="admin-link" href="#">Quản trị</a></div>
+<div class="menu" id="menu" hidden><a id="admin-link" href="#">QUẢN TRỊ</a></div>
 
-<main id="app"><p class="sub">Đang tải...</p></main>
+<main id="app"><div class="empty">ĐANG TẢI DỮ LIỆU...</div></main>
 <footer>© AZHLAM - SCRIPT</footer>
 
 <script>
@@ -78,7 +160,7 @@ function el(tag, props = {}, ...children) {
 function setCrumbs(items) {
   const parts = [];
   items.forEach((item, i) => {
-    if (i > 0) parts.push("/");
+    if (i > 0) parts.push(el("span", { style: "opacity:.4" }, "/"));
     parts.push(item.href ? el("a", { href: item.href }, item.label) : el("span", {}, item.label));
   });
   crumbs.replaceChildren(...parts);
@@ -90,34 +172,44 @@ function fmtDate(iso) {
 
 function renderHome() {
   setCrumbs([{ label: "Trang chủ" }]);
+  const total = CATS.reduce((n, c) => n + c.scripts.length, 0);
   app.replaceChildren(
-    el("h1", {}, "Chọn danh mục"),
-    el("p", { class: "sub" }, "Chọn một danh mục để xem các script đã được chia sẻ."),
+    el("section", { class: "hero" },
+      el("div", { class: "eyebrow" }, `${CATS.length} danh mục · ${total} script`),
+      el("h1", {}, "CHỌN DANH MỤC"),
+      el("p", { class: "sub" }, "Chọn một danh mục để xem các script đã được chia sẻ.")),
     CATS.length === 0
-      ? el("div", { class: "empty" }, "Chưa có danh mục nào.")
+      ? el("div", { class: "empty" }, "CHƯA CÓ DANH MỤC NÀO")
       : el("section", { class: "grid" }, ...CATS.map(cat =>
           el("button", { class: "card", on: { click: () => (location.hash = cat.slug) } },
+            el("div", { class: "card-ico" }, (cat.name || "?").charAt(0).toUpperCase()),
             el("h3", {}, cat.name),
             el("p", {}, cat.description || ""),
-            el("span", { class: "tag" }, `${cat.scripts.length} script`))))
+            el("div", { class: "card-foot" },
+              el("span", { class: "tag" }, `${cat.scripts.length} script`),
+              el("span", { class: "arrow", "aria-hidden": "true" }, "›")))))
   );
 }
 
 function renderCategory(cat) {
   setCrumbs([{ label: "Trang chủ", href: "#" }, { label: cat.name }]);
   app.replaceChildren(
-    el("h1", {}, cat.name),
-    el("p", { class: "sub" }, cat.description || ""),
+    el("section", { class: "hero" },
+      el("div", { class: "eyebrow" }, `Danh mục · ${cat.scripts.length} script`),
+      el("h1", {}, cat.name),
+      el("p", { class: "sub" }, cat.description || "")),
     cat.scripts.length === 0
-      ? el("div", { class: "empty" }, "Chưa có script trong mục này.")
+      ? el("div", { class: "empty" }, "CHƯA CÓ SCRIPT TRONG MỤC NÀY")
       : el("section", { class: "list" }, ...cat.scripts.map(s =>
-          el("button", { class: "card row", on: { click: () => (location.hash = `${cat.slug}/${s.id}`) } },
-            el("div", {},
+          el("button", { class: "card", on: { click: () => (location.hash = `${cat.slug}/${s.id}`) } },
+            el("div", { class: "card-body" },
               el("h3", {}, s.name),
               el("p", {}, s.description || ""),
-              s.game ? el("span", { class: "tag" }, s.game) : null,
-              el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`)),
-            el("span", { class: "arrow", "aria-hidden": "true" }, "›"))))
+              el("div", { class: "tags" },
+                s.game ? el("span", { class: "tag game" }, s.game) : null,
+                el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`))),
+            el("span", { class: "arrow-wrap" },
+              el("span", { class: "arrow", "aria-hidden": "true" }, "›")))))
   );
 }
 
@@ -127,24 +219,27 @@ function renderScript(cat, s) {
     { label: cat.name, href: `#${cat.slug}` },
     { label: s.name }
   ]);
-  const copyBtn = el("button", { class: "btn", type: "button" }, "Sao chép");
+  const copyBtn = el("button", { class: "btn", type: "button" }, "SAO CHÉP");
   copyBtn.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(s.code || "");
-      copyBtn.textContent = "Đã sao chép";
+      copyBtn.textContent = "ĐÃ SAO CHÉP";
     } catch (err) {
       console.error(err);
-      copyBtn.textContent = "Không sao chép được";
+      copyBtn.textContent = "KHÔNG SAO CHÉP ĐƯỢC";
     }
-    setTimeout(() => (copyBtn.textContent = "Sao chép"), 1600);
+    setTimeout(() => (copyBtn.textContent = "SAO CHÉP"), 1600);
   });
   app.replaceChildren(
     el("div", { class: "panel" },
-      el("h1", {}, s.name),
-      el("p", { class: "sub" }, s.description || ""),
-      s.game ? el("span", { class: "tag" }, s.game) : null,
-      el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`),
-      el("div", { class: "code-head" }, el("span", {}, "Mã script"), copyBtn),
+      el("div", { class: "panel-head" },
+        el("div", { class: "eyebrow" }, cat.name),
+        el("h1", {}, s.name),
+        el("p", { class: "sub" }, s.description || ""),
+        el("div", { class: "tags" },
+          s.game ? el("span", { class: "tag game" }, s.game) : null,
+          el("span", { class: "tag" }, `Cập nhật ${fmtDate(s.updated_at)}`))),
+      el("div", { class: "code-bar" }, el("span", {}, "Mã script"), copyBtn),
       el("pre", {}, el("code", {}, s.code || "")))
   );
 }
@@ -177,7 +272,7 @@ window.addEventListener("hashchange", route);
     route();
   } catch (err) {
     console.error(err);
-    app.replaceChildren(el("div", { class: "empty" }, "Không tải được dữ liệu. Vui lòng thử lại sau."));
+    app.replaceChildren(el("div", { class: "empty" }, "KHÔNG TẢI ĐƯỢC DỮ LIỆU"));
   }
 })();
 </script>
