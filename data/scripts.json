@@ -272,6 +272,14 @@
               "description": "HOPSERVER",
               "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/HopBoss.lua\"))()",
               "updated_at": "2026-12-21T15:04:36.429Z"
+            },
+            {
+              "id": "efb2560a-8a32-4726-933b-bd15b736052c",
+              "name": "REALKID HUB",
+              "game": "ROBLOX",
+              "description": "HOP SERVER",
+              "code": "getgenv().Key = \"\"\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/RealKidHop.lua\"))()",
+              "updated_at": "2026-12-21T15:05:10.235Z"
             }
           ]
         }
