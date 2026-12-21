@@ -117,6 +117,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/kazzzmo/bloxfr/refs/heads/main/momom.lua\"))()",
           "updated_at": "2026-12-21T12:41:33.711Z"
+        },
+        {
+          "id": "9b55d4eb-89b4-450b-a77e-ec98bfd105d3",
+          "name": "YIN HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/kazzzmo/bloxfr/refs/heads/main/yinyanhubv2.lua\"))()",
+          "updated_at": "2026-12-21T12:41:50.693Z"
         }
       ]
     },
