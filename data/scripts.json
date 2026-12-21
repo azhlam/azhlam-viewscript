@@ -53,6 +53,14 @@
           "description": "MAIN",
           "code": "loadstring(game:HttpGet(\"https://api.luarmor.net/files/v4/loaders/2529a5f9dfddd5523ca4e22f21cceffa.lua\"))()",
           "updated_at": "2026-12-21T12:38:27.966Z"
+        },
+        {
+          "id": "83104474-aad1-4a88-ba42-81e21f8dad84",
+          "name": "AZURE HUB",
+          "game": "ROBLOX",
+          "description": "MAIN",
+          "code": "loadstring(game:HttpGet(\"https://api.luarmor.net/files/v3/loaders/3b2169cf53bc6104dabe8e19562e5cc2.lua\"))()",
+          "updated_at": "2026-12-21T12:38:45.910Z"
         }
       ]
     },
