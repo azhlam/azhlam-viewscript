@@ -421,7 +421,15 @@
       "slug": "otherscript",
       "name": "OTHER SCRIPT",
       "description": "You might have what you need there, bro.",
-      "sections": []
+      "sections": [
+        {
+          "id": "0181e477-bce0-4a72-b794-8a6054a806d9",
+          "slug": "touch",
+          "name": "TOUCH",
+          "description": "That's right, click on me.",
+          "scripts": []
+        }
+      ]
     }
   ]
 }
