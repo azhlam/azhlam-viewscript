@@ -179,6 +179,14 @@
               "description": "PVP",
               "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/TeddyHub-AutoBounty-Ezz\"))()",
               "updated_at": "2026-12-21T14:59:45.182Z"
+            },
+            {
+              "id": "705e9cb7-b910-4eaf-85fa-17884e5222b7",
+              "name": "KS AUTO BOUNTY (MOBILE)",
+              "game": "ROBLOX",
+              "description": "PVP",
+              "code": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/flametest08-lgtm/kshub/refs/heads/main/autobounty.txt\"))()",
+              "updated_at": "2026-12-21T15:00:25.905Z"
             }
           ]
         },
