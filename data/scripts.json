@@ -258,7 +258,16 @@
           "slug": "kaitun-dungeon",
           "name": "KAITUN DUNGEON",
           "description": "dunglolbthan",
-          "scripts": []
+          "scripts": [
+            {
+              "id": "93eccc77-ff47-475b-96f2-f50232bf3fc2",
+              "name": "TRASH HUB",
+              "game": "ROBLOX",
+              "description": "DUNGEON",
+              "code": "getgenv().Config = {\n    Owner = \" \",\n    Helper = {\" \"},\n\n    SelectWeapon = \"Melee\", -- Sword\n    MethodTween = true,\n    DungeonMode = \"Easy\", -- Easy / Hard / Challenge\n    StopFloor = 20,\n    PickCard = \"Melee\", -- Melee / Sword\n\n    AutoRandomFruit = false,\n    AutoStoreFruit = false,\n    BoostFPS = false,\n}\nloadstring(game:HttpGet(\"https://raw.githubusercontent.com/tawaix/TrashHub/refs/heads/main/Dungeon.lua\"))()",
+              "updated_at": "2026-12-21T15:08:39.580Z"
+            }
+          ]
         },
         {
           "id": "18e09f00-ef5e-496c-814c-ead8c9381689",
