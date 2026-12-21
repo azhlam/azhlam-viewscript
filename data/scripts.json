@@ -15,6 +15,13 @@
           "updated_at": "2026-12-21T12:28:32.936Z"
         }
       ]
+    },
+    {
+      "id": "85c5f0c1-e80d-4edf-bd71-4a3c22275aaa",
+      "slug": "main",
+      "name": "99 NIGHT",
+      "description": "script for 99 night",
+      "scripts": []
     }
   ]
 }
