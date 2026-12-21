@@ -186,6 +186,13 @@
           "name": "KAITUN MAX",
           "description": "maxlbthan",
           "scripts": []
+        },
+        {
+          "id": "47d1e6be-5846-4c34-b707-abeddfca99c7",
+          "slug": "kaitun-dungeon",
+          "name": "KAITUN DUNGEON",
+          "description": "dunglolbthan",
+          "scripts": []
         }
       ]
     },
